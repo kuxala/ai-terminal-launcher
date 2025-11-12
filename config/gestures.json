@@ -1,0 +1,62 @@
+{
+  "gestures": {
+    "open_palm": {
+      "action": "launch_terminal",
+      "command": null,
+      "description": "Launch terminal window",
+      "enabled": true,
+      "require_hand": "Right"
+    },
+    "peace_sign": {
+      "action": "open_notes",
+      "command": null,
+      "description": "Open secure notes",
+      "enabled": true,
+      "require_hand": null
+    },
+    "closed_fist": {
+      "action": "vpn_toggle",
+      "command": null,
+      "description": "Toggle VPN connection (configure command)",
+      "enabled": false,
+      "require_hand": null
+    },
+    "thumbs_up": {
+      "action": "screenshot",
+      "command": null,
+      "description": "Take a screenshot",
+      "enabled": true,
+      "require_hand": null
+    },
+    "rock_sign": {
+      "action": "panic_lock",
+      "command": null,
+      "description": "Emergency screen lock (Panic gesture)",
+      "enabled": true,
+      "require_hand": null
+    },
+    "vulcan_salute": {
+      "action": "decoy_shell",
+      "command": null,
+      "description": "Launch decoy shell (Secret gesture)",
+      "enabled": true,
+      "require_hand": null
+    },
+    "pointing": {
+      "action": "custom_command",
+      "command": "echo 'Custom action'",
+      "description": "Execute custom command",
+      "enabled": false,
+      "require_hand": null
+    }
+  },
+  "settings": {
+    "gesture_confidence_threshold": 0.7,
+    "face_verification_threshold": 0.6,
+    "verification_interval_seconds": 30,
+    "action_cooldown_seconds": 2,
+    "camera_index": 0,
+    "enable_unauthorized_logging": true,
+    "enable_evidence_capture": true
+  }
+}
